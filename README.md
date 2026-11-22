@@ -2,15 +2,15 @@
 
 ## Overview
 
-This project proposes the implementation of a Virtual Laboratory (Virtual Lab) system for an EdTech company to support its digital transformation strategy and enhance STEM learning experiences.
+This project proposes a Virtual Lab Platform for Tri Viet Education Group to address limitations in STEM education, particularly its dependence on physical laboratories and fragmented learning data from Odoo and Excel. The project aims to improve practical learning experiences while enabling data-driven educational management.
 
-The Virtual Lab allows students to conduct simulated experiments in an interactive environment while enabling the organization to systematically collect and analyze learning data. Instead of functioning solely as a simulation tool, the system is designed as part of a broader data-driven educational ecosystem, where student interaction data can be used to improve learning outcomes, optimize operational decisions, and support personalized education.
+Using SWOT Analysis, Porter's Five Forces, Risk Assessment and the Digital Maturity Model (DMM), the project identifies key digital transformation challenges and develops an integrated solution combining interactive 3D STEM simulations with a centralized data ecosystem.
 
-The project evaluates the feasibility of the Virtual Lab initiative from multiple perspectives, including strategic positioning, industry competition, operational risks, and performance measurement. Strategic frameworks such as SWOT analysis and Porter’s Five Forces are used to analyze the company’s internal capabilities and the competitive landscape of the EdTech industry. In addition, risk analysis is conducted to identify potential technological, financial, and operational challenges.
+The proposed system follows a four-layer architecture, supported by AWS cloud infrastructure, Python (FastAPI), PostgreSQL Data Warehouse, and React.js with Babylon.js. An ETL pipeline integrates existing business data with student interaction logs, while a Galaxy Schema supports Learning Analytics through metrics such as experiment completion rates, thinking time, retry frequency, and safe interaction rates.
 
-To support data-driven management, a KPI dashboard is designed to visualize key performance indicators related to platform usage, student engagement, and operational efficiency.
+The implementation follows the Agile methodology over 10.5 months, covering infrastructure development, MVP implementation, testing, analytics, and deployment. Project feasibility is evaluated with an estimated initial investment of VND 3.7 billion, NPV of VND 1.048 billion, IRR of 31.82%, ROI of 36.52%, and a payback period of 3.35 years.
 
-Overall, the project demonstrates how a Virtual Lab platform can become a core digital infrastructure that not only improves the learning experience but also transforms educational data into a strategic asset for long-term competitive advantage.
+The project also sets performance targets, including a 30% increase in student engagement, 9% improvement in learning scores, and teacher satisfaction of at least 4.5/5. Ultimately, Virtual Lab is positioned as a strategic data asset that enhances learning experiences, improves operational efficiency, and creates recurring B2B licensing opportunities.
 
 # My Contribution
 
